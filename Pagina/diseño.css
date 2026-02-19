@@ -1,0 +1,87 @@
+/* Fuente general sans */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #e8d8c3; /* café pálido */
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* HEADER */
+.header-bg {
+  background-color: #a9deef;
+  padding: 40px 0;
+}
+
+.header-contenido {
+  background-color: #d4f1f9;
+  width: 80%;
+  margin: auto;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3.8em; /* más grande */
+  font-weight: 600;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2c3e50;
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+/* SECCIONES */
+main {
+  padding: 50px 0;
+}
+
+h2, h3, h4 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.bienvenida {
+  margin-bottom: 50px;
+}
+
+/* BLOQUES DE PRODUCTOS */
+.producto {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 40px auto;
+  width: 75%;
+  background-color: #fff4c9; /* amarillo pálido suave */
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.producto img {
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.descripcion {
+  text-align: left;
+  max-width: 450px;
+}
+
+.telefono {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 1.1em;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+}
